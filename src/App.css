@@ -1,0 +1,68 @@
+footer {
+    width: 100%;
+
+    padding: 22px 20px;
+
+    background: #0f172a;
+
+    color: #94a3b8;
+
+    text-align: center;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    letter-spacing: 0.3px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.08);
+
+    transition: all 0.3s ease;
+}
+
+/* Highlight TechHire text area through subtle gradient effect */
+footer::first-letter {
+    color: #4facfe;
+}
+
+/* Hover effect */
+footer:hover {
+    color: #cbd5e1;
+
+    background: #111c32;
+}
+
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    footer {
+        padding: 18px 12px;
+
+        font-size: 13px;
+
+        line-height: 1.6;
+    }
+
+}
+.btn {
+  background: #0f172a;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+body{
+  background-image: linear-gradient(to top, #e6e9f0 0%, #eef1f5 100%);
+  padding-top: 70px;
+  
+}
+h2 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #1e293b;
+}
+

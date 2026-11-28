@@ -1,0 +1,424 @@
+/* ================================
+   PROFILE PAGE
+================================ */
+
+.profile-page {
+    min-height: 100vh;
+    padding: 100px 20px 60px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    background:
+        radial-gradient(circle at 10% 20%, rgba(79, 172, 254, 0.18), transparent 30%),
+        radial-gradient(circle at 90% 80%, rgba(0, 242, 254, 0.16), transparent 30%),
+        linear-gradient(135deg, #f5f9ff, #eef5ff);
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* ================================
+   PROFILE CARD
+================================ */
+
+.profile-card {
+    width: 100%;
+    max-width: 850px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow:
+        0 20px 50px rgba(30, 80, 150, 0.12),
+        0 5px 15px rgba(0, 0, 0, 0.05);
+
+    border: 1px solid rgba(255, 255, 255, 0.8);
+
+    animation: profileAppear 0.6s ease;
+}
+
+
+/* ================================
+   HEADER
+================================ */
+
+.profile-header {
+    text-align: center;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #e8edf5;
+}
+
+.profile-avatar {
+    width: 90px;
+    height: 90px;
+
+    margin: 0 auto 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        135deg,
+        #4facfe,
+        #00c6ff
+    );
+
+    color: white;
+
+    font-size: 38px;
+    font-weight: 700;
+
+    box-shadow:
+        0 10px 25px rgba(79, 172, 254, 0.35);
+
+    border: 5px solid white;
+}
+
+.profile-header h1 {
+    margin: 0;
+
+    font-size: 30px;
+    font-weight: 700;
+
+    color: #172033;
+
+    letter-spacing: -0.5px;
+}
+
+.profile-header p {
+    margin-top: 8px;
+
+    color: #718096;
+    font-size: 15px;
+}
+
+
+/* ================================
+   PROFILE INFORMATION
+================================ */
+
+.profile-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+
+    padding: 30px 0;
+}
+
+.info-item {
+    padding: 20px;
+
+    background: #f7faff;
+
+    border: 1px solid #e5edf8;
+
+    border-radius: 14px;
+
+    transition: all 0.3s ease;
+}
+
+.info-item:hover {
+    transform: translateY(-3px);
+
+    border-color: #b8d9ff;
+
+    box-shadow: 0 8px 20px rgba(79, 172, 254, 0.10);
+}
+
+.info-item span {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    color: #718096;
+
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+.info-item strong {
+    display: block;
+
+    color: #1a202c;
+
+    font-size: 15px;
+
+    word-break: break-word;
+}
+
+
+/* ================================
+   RESUME SECTION
+================================ */
+
+.resume-section {
+    margin-top: 5px;
+
+    padding: 30px;
+
+    background: linear-gradient(
+        135deg,
+        #f8fbff,
+        #f1f7ff
+    );
+
+    border: 1px solid #e1ebf7;
+
+    border-radius: 18px;
+}
+
+.resume-section h2 {
+    margin: 0 0 8px;
+
+    font-size: 21px;
+    color: #172033;
+}
+
+.resume-section > p {
+    margin: 0 0 22px;
+
+    color: #718096;
+
+    font-size: 14px;
+}
+
+
+/* ================================
+   UPLOAD BUTTON
+================================ */
+
+.upload-btn {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 12px 24px;
+
+    border-radius: 10px;
+
+    background: linear-gradient(
+        135deg,
+        #4facfe,
+        #00c6ff
+    );
+
+    color: white;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    box-shadow: 0 8px 18px rgba(79, 172, 254, 0.25);
+
+    transition: all 0.3s ease;
+}
+
+.upload-btn:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 12px 25px rgba(79, 172, 254, 0.35);
+}
+
+.upload-btn:active {
+    transform: translateY(0);
+}
+
+
+/* ================================
+   RESUME UPLOADED
+================================ */
+
+.resume-uploaded {
+    padding: 20px;
+
+    background: white;
+
+    border: 1px solid #dce8f5;
+
+    border-radius: 14px;
+}
+
+.resume-uploaded p {
+    margin: 0 0 18px;
+
+    color: #1f7a4d;
+
+    font-size: 15px;
+    font-weight: 600;
+}
+
+
+/* ================================
+   RESUME BUTTONS
+================================ */
+
+.resume-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+
+/* View Resume */
+
+.view-resume-btn {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 11px 20px;
+
+    border-radius: 9px;
+
+    background: #172033;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+.view-resume-btn:hover {
+    background: #27344d;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 7px 15px rgba(23, 32, 51, 0.2);
+}
+
+
+/* Remove Resume */
+
+.remove-resume-btn {
+    padding: 11px 20px;
+
+    border-radius: 9px;
+
+    background: white;
+
+    color: #dc3545;
+
+    border: 1px solid #f0b8bd;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.remove-resume-btn:hover {
+    background: #fff1f2;
+
+    border-color: #dc3545;
+
+    transform: translateY(-2px);
+}
+
+
+/* ================================
+   NO PROFILE
+================================ */
+
+.profile-card h2 {
+    color: #172033;
+}
+
+.profile-card > p {
+    color: #718096;
+}
+
+
+/* ================================
+   ANIMATION
+================================ */
+
+@keyframes profileAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+
+    .profile-page {
+        padding: 90px 15px 40px;
+    }
+
+    .profile-card {
+        padding: 28px 20px;
+        border-radius: 20px;
+    }
+
+    .profile-info {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-header h1 {
+        font-size: 25px;
+    }
+
+    .profile-avatar {
+        width: 80px;
+        height: 80px;
+
+        font-size: 32px;
+    }
+
+    .resume-section {
+        padding: 22px;
+    }
+}
+
+
+/* ================================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 480px) {
+
+    .profile-page {
+        padding: 80px 10px 30px;
+    }
+
+    .profile-card {
+        padding: 24px 15px;
+    }
+
+    .resume-buttons {
+        flex-direction: column;
+    }
+
+    .view-resume-btn,
+    .remove-resume-btn,
+    .upload-btn {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}

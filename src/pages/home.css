@@ -1,0 +1,260 @@
+/* =========================
+   HOME PAGE
+   ========================= */
+
+.home-page {
+    min-height: calc(100vh - 70px);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 60px 20px;
+
+    background:
+        radial-gradient(
+            circle at 15% 20%,
+            rgba(79, 172, 254, 0.18),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 85% 80%,
+            rgba(0, 242, 254, 0.14),
+            transparent 35%
+        ),
+        #f8fafc;
+
+    text-align: center;
+}
+
+
+/* =========================
+   CONTENT
+   ========================= */
+
+.home-content {
+    max-width: 850px;
+
+    animation: homeFade 0.8s ease;
+}
+
+
+/* Small badge */
+
+.home-badge {
+    display: inline-block;
+
+    padding: 8px 16px;
+
+    margin-bottom: 22px;
+
+    border-radius: 50px;
+
+    background: rgba(79, 172, 254, 0.1);
+
+    border: 1px solid rgba(79, 172, 254, 0.25);
+
+    color: #1683d8;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    letter-spacing: 0.3px;
+}
+
+
+/* =========================
+   HEADING
+   ========================= */
+
+.home-content h1 {
+    margin: 0;
+
+    color: #0f172a;
+
+    font-size: clamp(42px, 6vw, 72px);
+
+    font-weight: 800;
+
+    line-height: 1.1;
+
+    letter-spacing: -2px;
+}
+
+.home-content h1 span {
+    display: block;
+
+    background: linear-gradient(
+        90deg,
+        #4facfe,
+        #00c6ff
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    background-clip: text;
+}
+
+
+/* =========================
+   DESCRIPTION
+   ========================= */
+
+.home-content p {
+    max-width: 720px;
+
+    margin: 25px auto 35px;
+
+    color: #64748b;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================
+   BUTTONS
+   ========================= */
+
+.home-buttons {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 14px;
+
+    flex-wrap: wrap;
+}
+
+.home-button {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-width: 150px;
+
+    padding: 13px 25px;
+
+    border-radius: 9px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+
+/* Primary */
+
+.home-button.primary {
+    color: #ffffff;
+
+    background: linear-gradient(
+        135deg,
+        #4facfe,
+        #00c6ff
+    );
+
+    box-shadow:
+        0 8px 20px rgba(79, 172, 254, 0.25);
+}
+
+.home-button.primary:hover {
+    color: #ffffff;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 12px 28px rgba(79, 172, 254, 0.35);
+}
+
+
+/* Secondary */
+
+.home-button.secondary {
+    color: #0f172a;
+
+    background: #ffffff;
+
+    border: 1px solid #dbe3ec;
+
+    box-shadow: 0 5px 15px rgba(15, 23, 42, 0.06);
+}
+
+.home-button.secondary:hover {
+    color: #1683d8;
+
+    border-color: #4facfe;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.1);
+}
+
+
+/* =========================
+   ANIMATION
+   ========================= */
+
+@keyframes homeFade {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+   ========================= */
+
+@media (max-width: 600px) {
+
+    .home-page {
+        min-height: calc(100vh - 60px);
+
+        padding: 45px 20px;
+    }
+
+    .home-content h1 {
+        font-size: 42px;
+
+        letter-spacing: -1px;
+    }
+
+    .home-content p {
+        font-size: 15px;
+
+        line-height: 1.7;
+    }
+
+    .home-buttons {
+        flex-direction: column;
+
+        width: 100%;
+    }
+
+    .home-button {
+        width: 100%;
+
+        max-width: 280px;
+    }
+
+}

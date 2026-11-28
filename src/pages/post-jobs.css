@@ -1,0 +1,533 @@
+/* =========================================
+   POST JOBS PAGE
+========================================= */
+.text-area{
+  background: white;
+  width: 100%;
+  color:black;
+  font-size: small;
+}
+
+
+.postjobs-page {
+  min-height: 80vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 50px 20px;
+
+  position: relative;
+  overflow: hidden;
+
+  background: linear-gradient(
+    135deg,
+    #f8fafc,
+    #eff6ff,
+    #ecfeff
+  );
+}
+
+
+/* =========================================
+   BACKGROUND GLOW
+========================================= */
+
+.postjobs-page::before {
+  content: "";
+
+  position: absolute;
+
+  width: 300px;
+  height: 300px;
+
+  top: -100px;
+  left: -100px;
+
+  border-radius: 50%;
+
+  background: #2563eb;
+
+  filter: blur(100px);
+
+  opacity: 0.18;
+
+  animation: floatBlue 7s ease-in-out infinite;
+}
+
+
+.postjobs-page::after {
+  content: "";
+
+  position: absolute;
+
+  width: 300px;
+  height: 300px;
+
+  right: -100px;
+  bottom: -100px;
+
+  border-radius: 50%;
+
+  background: #06b6d4;
+
+  filter: blur(100px);
+
+  opacity: 0.18;
+
+  animation: floatCyan 8s ease-in-out infinite reverse;
+}
+
+
+@keyframes floatBlue {
+
+  0% {
+    transform: translate(0, 0);
+  }
+
+  50% {
+    transform: translate(40px, 30px);
+  }
+
+  100% {
+    transform: translate(0, 0);
+  }
+
+}
+
+
+@keyframes floatCyan {
+
+  0% {
+    transform: translate(0, 0);
+  }
+
+  50% {
+    transform: translate(-40px, -30px);
+  }
+
+  100% {
+    transform: translate(0, 0);
+  }
+
+}
+
+
+/* =========================================
+   HEADING
+========================================= */
+
+.postjobs-page h2 {
+  position: relative;
+
+  z-index: 1;
+
+  margin: 0 0 8px;
+
+  font-size: 32px;
+
+  font-weight: 700;
+
+  background: linear-gradient(
+    90deg,
+    #1e3a5f,
+    #2563eb,
+    #06b6d4,
+    #2563eb
+  );
+
+  background-size: 250% auto;
+
+  background-clip: text;
+
+  -webkit-background-clip: text;
+
+  color: transparent;
+
+  animation:
+    headingGlow 4s linear infinite,
+    headingEntrance 0.8s ease-out;
+}
+
+
+@keyframes headingGlow {
+
+  0% {
+    background-position: 0% center;
+  }
+
+  100% {
+    background-position: 250% center;
+  }
+
+}
+
+
+@keyframes headingEntrance {
+
+  from {
+    opacity: 0;
+
+    transform: translateY(-20px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+
+}
+
+
+/* =========================================
+   SUBTITLE
+========================================= */
+
+.postjobs-page > p {
+  position: relative;
+
+  z-index: 1;
+
+  margin: 0 0 25px;
+
+  color: #64748b;
+
+  font-size: 15px;
+
+  animation: subtitleFade 1s ease-out;
+}
+
+
+@keyframes subtitleFade {
+
+  from {
+    opacity: 0;
+
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+
+}
+
+
+/* =========================================
+   FORM CARD
+========================================= */
+
+.postjobs-page form {
+  position: relative;
+
+  z-index: 1;
+
+  width: 600px;
+
+  padding: 40px 45px;
+
+  box-sizing: border-box;
+
+  background: rgba(255, 255, 255, 0.92);
+
+  border: 1px solid rgba(255, 255, 255, 0.8);
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 25px 60px rgba(15, 23, 42, 0.15),
+    0 0 0 1px rgba(255, 255, 255, 0.4);
+
+  backdrop-filter: blur(15px);
+
+  -webkit-backdrop-filter: blur(15px);
+
+  animation: cardEntrance 0.9s
+    cubic-bezier(0.22, 1, 0.36, 1);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+
+/* =========================================
+   CARD HOVER
+========================================= */
+
+.postjobs-page form:hover {
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 30px 70px rgba(15, 23, 42, 0.20),
+    0 0 30px rgba(37, 99, 235, 0.08);
+}
+
+
+@keyframes cardEntrance {
+
+  from {
+    opacity: 0;
+
+    transform:
+      translateY(50px)
+      scale(0.94);
+  }
+
+  to {
+    opacity: 1;
+
+    transform:
+      translateY(0)
+      scale(1);
+  }
+
+}
+
+
+/* =========================================
+   LABELS
+========================================= */
+
+.postjobs-page form label {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: #1e293b;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  animation: labelSlide 0.7s ease-out;
+}
+
+
+@keyframes labelSlide {
+
+  from {
+    opacity: 0;
+
+    transform: translateX(-15px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateX(0);
+  }
+
+}
+
+
+/* =========================================
+   INPUTS & SELECT
+========================================= */
+
+.postjobs-page form input,
+.postjobs-page form select {
+  width: 100%;
+
+  height: 45px;
+
+  padding: 0 14px;
+
+  margin-bottom: 20px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #cbd5e1;
+
+  border-radius: 10px;
+
+  outline: none;
+
+  background: rgba(248, 250, 252, 0.9);
+
+  color: #1e293b;
+
+  font-size: 14px;
+
+  font-family: inherit;
+
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease,
+    background 0.3s ease;
+}
+
+
+/* =========================================
+   INPUT FOCUS
+========================================= */
+
+.postjobs-page form input:focus,
+.postjobs-page form select:focus {
+  border-color: #2563eb;
+
+  background: #ffffff;
+
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 0 0 3px rgba(37, 99, 235, 0.12),
+    0 5px 15px rgba(37, 99, 235, 0.08);
+}
+
+
+/* =========================================
+   PLACEHOLDER
+========================================= */
+
+.postjobs-page form input::placeholder {
+  color: #94a3b8;
+}
+
+
+/* =========================================
+   SELECT
+========================================= */
+
+.postjobs-page form select {
+  cursor: pointer;
+}
+
+
+/* =========================================
+   POST JOB BUTTON
+========================================= */
+
+.postjobs-page form button {
+  position: relative;
+
+  width: 100%;
+
+  height: 48px;
+
+  margin-top: 5px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: linear-gradient(
+    135deg,
+    #1e3a5f,
+    #2563eb,
+    #06b6d4
+  );
+
+  background-size: 200% auto;
+
+  color: white;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  overflow: hidden;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background-position 0.5s ease;
+}
+
+
+/* =========================================
+   BUTTON SHINE
+========================================= */
+
+.postjobs-page form button::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: -100%;
+
+  width: 60%;
+  height: 100%;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.3),
+    transparent
+  );
+
+  transform: skewX(-20deg);
+
+  transition: left 0.5s ease;
+}
+
+
+.postjobs-page form button:hover::before {
+  left: 130%;
+}
+
+
+.postjobs-page form button:hover {
+  transform: translateY(-3px);
+
+  background-position: 100% center;
+
+  box-shadow:
+    0 10px 25px rgba(37, 99, 235, 0.30);
+}
+
+
+.postjobs-page form button:active {
+  transform: scale(0.97);
+}
+
+
+@media (max-width: 700px) {
+
+  .postjobs-page {
+    padding: 35px 15px;
+  }
+
+  .postjobs-page h2 {
+    font-size: 28px;
+  }
+
+  .postjobs-page > p {
+    font-size: 14px;
+
+    text-align: center;
+  }
+
+  .postjobs-page form {
+    width: 100%;
+
+    max-width: 600px;
+
+    padding: 35px 25px;
+  }
+
+}
+
+@media (max-width: 400px) {
+
+  .postjobs-page {
+    padding: 25px 12px;
+  }
+
+  .postjobs-page h2 {
+    font-size: 25px;
+  }
+
+  .postjobs-page form {
+    padding: 30px 20px;
+  }
+
+}

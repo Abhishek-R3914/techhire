@@ -1,0 +1,261 @@
+/* =========================
+   PROFESSIONAL TECHHIRE NAVBAR
+   ========================= */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 70px;
+
+    z-index: 9999;
+
+    padding: 14px 5%;
+
+    background: #0f292a !important;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+/* Brand */
+.navbar-brand {
+    color: #ffffff !important;
+
+    font-size: 25px;
+    font-weight: 700;
+
+    letter-spacing: 0.5px;
+
+    transition: 0.3s ease;
+}
+
+.navbar-brand:hover {
+    color: #4facfe !important;
+}
+
+/* Navigation */
+.navbar-nav {
+    align-items: center;
+    gap: 5px;
+}
+
+/* Nav links */
+.navbar .nav-link {
+    position: relative;
+
+    color: #cbd5e1 !important;
+
+    font-size: 15px;
+    font-weight: 500;
+
+    padding: 9px 15px !important;
+
+    border-radius: 8px;
+
+    transition: all 0.3s ease;
+}
+
+/* Hover */
+.navbar .nav-link:hover {
+    color: #ffffff !important;
+
+    background: rgba(79, 172, 254, 0.10);
+
+    transform: translateY(-1px);
+}
+
+/* Underline animation */
+.navbar .nav-link::after {
+    content: "";
+
+    position: absolute;
+
+    left: 50%;
+    bottom: 3px;
+
+    width: 0;
+    height: 2px;
+
+    background: #4facfe;
+
+    border-radius: 10px;
+
+    transform: translateX(-50%);
+
+    transition: width 0.3s ease;
+}
+
+.navbar .nav-link:hover::after {
+    width: 50%;
+}
+
+
+/* =========================
+   LOGOUT BUTTON
+   ========================= */
+
+.logout-btn {
+    margin-left: 5px;
+
+    padding: 8px 18px;
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    border-radius: 8px;
+
+    background: transparent;
+
+    color: #cbd5e1;
+
+    font-size: 15px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+    background: #ef4444;
+
+    border-color: #ef4444;
+
+    color: #ffffff;
+
+    transform: translateY(-1px);
+
+    box-shadow: 0 5px 15px rgba(239, 68, 68, 0.25);
+}
+
+
+/* =========================
+   LOGIN / SIGNUP
+   ========================= */
+
+/* Login */
+.navbar .nav-link[href="/login"] {
+    margin-left: 5px;
+
+    color: #ffffff !important;
+
+    background: linear-gradient(
+        135deg,
+        #4facfe,
+        #00c6ff
+    );
+
+    padding: 8px 18px !important;
+
+    box-shadow: 0 4px 12px rgba(79, 172, 254, 0.2);
+}
+
+.navbar .nav-link[href="/login"]:hover {
+    background: linear-gradient(
+        135deg,
+        #00c6ff,
+        #4facfe
+    );
+
+    transform: translateY(-1px);
+
+    box-shadow: 0 6px 18px rgba(79, 172, 254, 0.35);
+}
+
+.navbar .nav-link[href="/login"]::after {
+    display: none;
+}
+
+
+/* Signup */
+.navbar .nav-link[href="/signup"] {
+    color: #ffffff !important;
+
+    border: 1px solid #4facfe;
+
+    padding: 7px 17px !important;
+
+    margin-left: 2px;
+}
+
+.navbar .nav-link[href="/signup"]:hover {
+    background: rgba(79, 172, 254, 0.12);
+}
+
+
+/* =========================
+   MOBILE TOGGLER
+   ========================= */
+
+.navbar-toggler {
+    border: 1px solid rgba(255, 255, 255, 0.25) !important;
+
+    padding: 7px 9px;
+
+    border-radius: 8px;
+}
+
+.navbar-toggler:focus {
+    box-shadow: 0 0 0 2px rgba(79, 172, 254, 0.25);
+}
+
+/* Make Bootstrap hamburger icon visible */
+.navbar-light .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+
+/* =========================
+   MOBILE
+   ========================= */
+
+@media (max-width: 991px) {
+
+    .navbar {
+        padding: 13px 5%;
+    }
+
+    .navbar-collapse {
+        margin-top: 12px;
+
+        padding: 12px;
+
+        background: #111c32;
+
+        border-radius: 12px;
+
+        border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .navbar-nav {
+        align-items: stretch;
+
+        gap: 4px;
+    }
+
+    .navbar .nav-link {
+        width: 100%;
+
+        padding: 10px 14px !important;
+    }
+
+    .navbar .nav-link[href="/login"] {
+        margin: 4px 0;
+        text-align: center;
+    }
+
+    .navbar .nav-link[href="/signup"] {
+        margin: 4px 0;
+        text-align: center;
+    }
+
+    .logout-btn {
+        width: 100%;
+
+        margin: 4px 0;
+
+        text-align: left;
+    }
+}

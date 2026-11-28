@@ -1,0 +1,458 @@
+/* =========================================
+   APPLIED JOBS PAGE
+========================================= */
+
+.jobs-page {
+  min-height: 80vh;
+  padding: 50px 35px;
+
+  background: #f5f7fb;
+
+  position: relative;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.jobs-header {
+  max-width: 1200px;
+
+  margin: 0 auto 35px;
+
+  padding-left: 5px;
+
+  animation: headerShow 0.7s ease;
+}
+
+
+.jobs-header h1 {
+  margin: 0;
+
+  color: #172033;
+
+  font-size: 32px;
+
+  font-weight: 700;
+
+  letter-spacing: -0.5px;
+}
+
+
+.jobs-header p {
+  margin: 8px 0 0;
+
+  color: #7a8496;
+
+  font-size: 15px;
+}
+
+
+/* =========================================
+   HEADER ANIMATION
+========================================= */
+
+@keyframes headerShow {
+
+  from {
+    opacity: 0;
+
+    transform: translateY(-15px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+
+}
+
+
+/* =========================================
+   JOBS CONTAINER
+========================================= */
+
+.jobs-container {
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(350px, 1fr));
+
+  gap: 22px;
+}
+
+
+/* =========================================
+   JOB CARD
+========================================= */
+
+.job-card {
+  position: relative;
+
+  padding: 25px;
+
+  background: #ffffff;
+
+  border: 1px solid #e7eaf0;
+
+  border-radius: 14px;
+
+  box-shadow:
+    0 5px 20px rgba(23, 32, 51, 0.06);
+
+  overflow: hidden;
+
+  animation: cardShow 0.6s ease both;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+
+/* =========================================
+   LEFT ACCENT
+========================================= */
+
+.job-card::before {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  top: 0;
+
+  width: 4px;
+  height: 100%;
+
+  background: linear-gradient(
+    180deg,
+    #2563eb,
+    #06b6d4
+  );
+}
+
+
+/* =========================================
+   CARD ANIMATION
+========================================= */
+
+@keyframes cardShow {
+
+  from {
+    opacity: 0;
+
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+
+}
+
+
+/* =========================================
+   CARD HOVER
+========================================= */
+
+.job-card:hover {
+  transform: translateY(-5px);
+
+  border-color: #d8e1f2;
+
+  box-shadow:
+    0 15px 35px rgba(23, 32, 51, 0.12);
+}
+
+
+/* =========================================
+   JOB TITLE
+========================================= */
+
+.job-card h2 {
+  margin: 0 0 7px;
+
+  color: #172033;
+
+  font-size: 21px;
+
+  font-weight: 700;
+}
+
+
+/* =========================================
+   COMPANY
+========================================= */
+
+.job-card h3 {
+  margin: 0 0 20px;
+
+  color: #2563eb;
+
+  font-size: 15px;
+
+  font-weight: 600;
+}
+
+
+/* =========================================
+   JOB DETAILS
+========================================= */
+
+.job-card > p {
+  display: flex;
+
+  align-items: center;
+
+  margin: 9px 0;
+
+  color: #596579;
+
+  font-size: 14px;
+}
+
+
+/* =========================================
+   DETAIL ICON STYLE
+========================================= */
+
+.job-card > p::before {
+  content: "";
+
+  width: 7px;
+  height: 7px;
+
+  margin-right: 10px;
+
+  border-radius: 50%;
+
+  background: #2563eb;
+
+  flex-shrink: 0;
+}
+
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.job-card .description {
+  display: block;
+
+  margin-top: 18px;
+
+  padding-top: 16px;
+
+  border-top: 1px solid #edf0f4;
+
+  color: #697386;
+
+  line-height: 1.6;
+}
+
+
+.job-card .description::before {
+  display: none;
+}
+
+
+/* =========================================
+   SKILLS
+========================================= */
+
+.skills {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 7px;
+
+  margin-top: 18px;
+}
+
+
+.skills span {
+  padding: 6px 10px;
+
+  background: #eef4ff;
+
+  border: 1px solid #dbe7ff;
+
+  border-radius: 6px;
+
+  color: #2563eb;
+
+  font-size: 12px;
+
+  font-weight: 600;
+
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+
+.skills span:hover {
+  background: #dfeaff;
+
+  transform: translateY(-2px);
+}
+
+
+/* =========================================
+   APPLIED BUTTON
+========================================= */
+
+.applied-btn {
+  width: 100%;
+
+  height: 40px;
+
+  margin-top: 22px;
+
+  border: 1px solid #bbf0d0;
+
+  border-radius: 7px;
+
+  background: #ecfdf3;
+
+  color: #15803d;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  cursor: default;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* =========================================
+   NO JOBS
+========================================= */
+
+.no-jobs {
+  max-width: 450px;
+
+  margin: 80px auto;
+
+  padding: 45px 30px;
+
+  text-align: center;
+
+  background: #ffffff;
+
+  border: 1px solid #e7eaf0;
+
+  border-radius: 14px;
+
+  box-shadow:
+    0 10px 30px rgba(23, 32, 51, 0.07);
+
+  animation: emptyShow 0.7s ease;
+}
+
+
+.no-jobs h3 {
+  margin: 0 0 10px;
+
+  color: #172033;
+
+  font-size: 21px;
+}
+
+
+.no-jobs p {
+  margin: 0;
+
+  color: #7a8496;
+
+  font-size: 14px;
+}
+
+
+@keyframes emptyShow {
+
+  from {
+    opacity: 0;
+
+    transform: scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: scale(1);
+  }
+
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+  .jobs-page {
+    padding: 40px 20px;
+  }
+
+  .jobs-header h1 {
+    font-size: 28px;
+  }
+
+  .jobs-container {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 450px) {
+
+  .jobs-page {
+    padding: 30px 15px;
+  }
+
+  .jobs-header {
+    margin-bottom: 25px;
+  }
+
+  .jobs-header h1 {
+    font-size: 25px;
+  }
+
+  .jobs-header p {
+    font-size: 14px;
+  }
+
+  .job-card {
+    padding: 22px;
+  }
+
+  .job-card h2 {
+    font-size: 19px;
+  }
+
+  .job-card h3 {
+    font-size: 14px;
+  }
+
+}

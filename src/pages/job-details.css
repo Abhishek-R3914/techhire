@@ -1,0 +1,416 @@
+/* =========================================
+   JOB DETAILS PAGE
+========================================= */
+
+.job-details-page {
+    min-height: calc(100vh - 74px);
+
+    padding: 60px 20px;
+
+    background: #f4f7fb;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   MAIN JOB CARD
+========================================= */
+
+.job-details-container {
+    width: 90%;
+    max-width: 1000px;
+
+    margin: 0 auto;
+
+    background: #ffffff;
+
+    border-radius: 18px;
+
+    border: 1px solid #e3e8ef;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.job-details-header {
+    padding: 35px 40px;
+
+    background: linear-gradient(
+        135deg,
+        #f8fbff,
+        #eef6ff
+    );
+
+    border-bottom: 1px solid #e4e9ef;
+}
+
+.job-details-header h1 {
+    margin: 0 0 10px;
+
+    color: #172033;
+
+    font-size: 34px;
+
+    font-weight: 700;
+}
+
+.job-details-header h2 {
+    margin: 0 0 10px;
+
+    color: #2489e8;
+
+    font-size: 20px;
+
+    font-weight: 600;
+}
+
+.job-details-header p {
+    margin: 0;
+
+    color: #687586;
+
+    font-size: 15px;
+}
+
+
+/* =========================================
+   JOB INFORMATION
+========================================= */
+
+.job-info {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 18px;
+
+    padding: 28px 40px;
+
+    background: #ffffff;
+}
+
+.job-info > div {
+    padding: 18px 20px;
+
+    background: #f8fafc;
+
+    border: 1px solid #e5eaf0;
+
+    border-radius: 12px;
+}
+
+.job-info span {
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #7b8794;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.5px;
+}
+
+.job-info strong {
+    color: #1d2939;
+
+    font-size: 16px;
+}
+
+
+/* =========================================
+   JOB SECTION
+========================================= */
+
+.job-section {
+    margin: 0 40px;
+
+    padding: 25px 0;
+
+    border-top: 1px solid #e9edf2;
+}
+
+.job-section h3 {
+    margin: 0 0 15px;
+
+    color: #172033;
+
+    font-size: 21px;
+
+    font-weight: 600;
+}
+
+.job-section p {
+    margin: 0;
+
+    color: #596575;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   SKILLS
+========================================= */
+
+.skills {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+}
+
+.skills span {
+    display: inline-block;
+
+    padding: 8px 15px;
+
+    background: #eef6ff;
+
+    color: #1976d2;
+
+    border: 1px solid #cfe4fa;
+
+    border-radius: 20px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    transition: 0.2s ease;
+}
+
+.skills span:hover {
+    background: #2489e8;
+
+    color: white;
+
+    border-color: #2489e8;
+}
+
+
+/* =========================================
+   ACTION AREA
+========================================= */
+
+.job-actions {
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 12px;
+
+    padding: 25px 40px 35px;
+
+    margin-top: 5px;
+
+    border-top: 1px solid #e9edf2;
+
+    background: #ffffff;
+}
+
+
+/* =========================================
+   APPLY BUTTON
+========================================= */
+
+.apply-btn {
+    min-width: 150px;
+
+    padding: 12px 24px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #248fe5;
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.25s ease;
+}
+
+.apply-btn:hover {
+    background: #1478c9;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 6px 15px rgba(36, 143, 229, 0.25);
+}
+
+
+/* =========================================
+   BACK BUTTON
+========================================= */
+
+.back-btn {
+    min-width: 150px;
+
+    padding: 12px 24px;
+
+    border: 1px solid #ccd5df;
+
+    border-radius: 8px;
+
+    background: white;
+
+    color: #344054;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.25s ease;
+}
+
+.back-btn:hover {
+    background: #f5f7fa;
+
+    border-color: #aeb9c6;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   JOB NOT FOUND
+========================================= */
+
+.no-jobs {
+    min-height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    background: #f4f7fb;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.no-jobs h2 {
+    color: #172033;
+
+    font-size: 26px;
+}
+
+.no-jobs button {
+    padding: 11px 22px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #248fe5;
+
+    color: white;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .job-details-page {
+        padding: 35px 15px;
+    }
+
+    .job-details-container {
+        width: 100%;
+    }
+
+    .job-details-header {
+        padding: 28px 25px;
+    }
+
+    .job-details-header h1 {
+        font-size: 27px;
+    }
+
+    .job-info {
+        grid-template-columns: 1fr;
+
+        padding: 25px;
+    }
+
+    .job-section {
+        margin: 0 25px;
+    }
+
+    .job-actions {
+        padding: 25px;
+
+        justify-content: stretch;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .job-details-page {
+        padding: 25px 10px;
+    }
+
+    .job-details-header {
+        padding: 25px 20px;
+    }
+
+    .job-details-header h1 {
+        font-size: 24px;
+    }
+
+    .job-info {
+        padding: 20px;
+    }
+
+    .job-section {
+        margin: 0 20px;
+    }
+
+    .job-actions {
+        flex-direction: column;
+
+        padding: 20px;
+    }
+
+    .apply-btn,
+    .back-btn {
+        width: 100%;
+    }
+}
